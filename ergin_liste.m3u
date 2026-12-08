@@ -89,5 +89,5 @@ http://xbyte.lxi.be/vavo.php?ID=3718336295
 http://xbyte.lxi.be/vavo.php?ID=1313768516
 #EXTINF:-1 group-title="Other",S SPORT 2 (7)
 http://xbyte.lxi.be/vavo.php?ID=1234604880
-EXTINF:-1 tvg-logo="https://go4.pw/VIP/4k_ultra.png" group-title="VIP | 4K ULTRA HD",VIP - PLANETA 4K
+#EXTINF:-1 tvg-logo="https://go4.pw/VIP/4k_ultra.png" group-title="VIP | PLANETA 4K
 http://tvlink.top:80/52FC085A1D9F/308DCAD78914/1470228
