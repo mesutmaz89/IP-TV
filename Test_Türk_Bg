@@ -5241,6 +5241,9 @@ http://mns4k.xyz:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AE1%3AEC&stream=66658
 #EXTINF:-1 tvg-id="" tvg-name="PLANETA" tvg-logo="https://logolarimiz.com/logo/Bulgaristan/PLANETA.png" tvg-chno="6754" group-title="BG • MUSIC",PLANETA
 http://mns4k.xyz:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AE1%3AEC&stream=666587&extension=ts
 
+#EXTINF:-1 group-title="BG • MUSIC",PLANETA 4K (1)
+http://tvlink.top:80/52FC085A1D9F/308DCAD78914/1470228
+
 #EXTINF:-1 tvg-id="" tvg-name="THE VOICE" tvg-logo="https://logolarimiz.com/logo/Bulgaristan/THE.VOICE.png" tvg-chno="6755" group-title="BG • MUSIC",THE VOICE
 http://mns4k.xyz:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AE1%3AEC&stream=666586&extension=ts
 
